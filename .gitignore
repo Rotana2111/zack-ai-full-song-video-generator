@@ -1,0 +1,50 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local environment
+.env
+.env.local
+*.key
+secrets.json
+
+# Build & packaging outputs
+build/
+dist/
+release/
+*.exe
+*.zip
+*.msi
+Output/
+
+# Runtime user data & generated media
+data/
+projects/
+cache/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.srt
+*.ass
+!tests/fixtures/*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
